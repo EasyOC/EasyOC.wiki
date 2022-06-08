@@ -97,3 +97,7 @@ query MyQuery {
   }
 }
 ```
+
+### default content type query
+
+![image](https://user-images.githubusercontent.com/15613121/172648435-6617a061-c975-4c35-88f0-75bbbf2a865f.png)
